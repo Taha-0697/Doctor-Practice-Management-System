@@ -1,0 +1,15 @@
+[
+  { "href": "/admin", "label": "Overview Dashboard", "icon": "📊", "roles": ["admin"] },
+  { "href": "/admin/roles", "label": "Role Management", "icon": "🛡️", "roles": ["admin"] },
+  { "href": "/admin/reviews", "label": "Doctor Reviews", "icon": "⭐", "roles": ["admin"] },
+  { "href": "/dashboard", "label": "Dashboard", "icon": "📊", "roles": ["doctor", "assistant"] },
+  { "href": "/hospitals", "label": "Hospitals", "icon": "🏥", "roles": ["doctor"] },
+  { "href": "/appointments", "label": "Appointments", "icon": "📅", "roles": ["doctor", "assistant"] },
+  { "href": "/patients", "label": "Patients", "icon": "🩺", "roles": ["doctor", "assistant"] },
+  { "href": "/prescriptions", "label": "Prescriptions", "icon": "💊", "roles": ["doctor"] },
+  { "href": "/care-areas/opd", "label": "Care Areas", "icon": "🚑", "roles": ["doctor"] },
+  { "href": "/earnings", "label": "Earnings", "icon": "💰", "roles": ["doctor"] },
+  { "href": "/assistants", "label": "Assistants", "icon": "👥", "roles": ["doctor"] },
+  { "href": "/videos", "label": "Videos", "icon": "🎥", "roles": ["doctor"] },
+  { "href": "/settings", "label": "Settings", "icon": "⚙️", "roles": ["doctor", "admin"] }
+]

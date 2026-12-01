@@ -1,0 +1,29 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "react": ["./node_modules/@types/react/index.d.ts"],
+      "react/jsx-runtime": ["./node_modules/@types/react/jsx-runtime.d.ts"],
+      "@dpms/config": ["../../packages/config/src/index.ts"],
+      "@dpms/config/*": ["../../packages/config/src/*"],
+      "@dpms/schemas": ["../../packages/schemas/src/index.ts"],
+      "@dpms/db": ["../../packages/db/src/index.ts"],
+      "@dpms/services": ["../../packages/services/src/index.ts"],
+      "@dpms/api-client": ["../../packages/api-client/src/index.ts"],
+      "@dpms/ui": ["../../packages/ui/src/index.ts"]
+    },
+    "allowJs": true,
+    "noEmit": true,
+    "incremental": true,
+    "jsx": "preserve"
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@dpms/config": ["packages/config/src/index.ts"],
+      "@dpms/config/*": ["packages/config/src/*"],
+      "@dpms/schemas": ["packages/schemas/src/index.ts"],
+      "@dpms/schemas/*": ["packages/schemas/src/*"],
+      "@dpms/db": ["packages/db/src/index.ts"],
+      "@dpms/db/*": ["packages/db/src/*"],
+      "@dpms/services": ["packages/services/src/index.ts"],
+      "@dpms/services/*": ["packages/services/src/*"],
+      "@dpms/api-client": ["packages/api-client/src/index.ts"],
+      "@dpms/api-client/*": ["packages/api-client/src/*"],
+      "@dpms/ui": ["packages/ui/src/index.ts"],
+      "@dpms/ui/*": ["packages/ui/src/*"]
+    }
+  }
+}
+

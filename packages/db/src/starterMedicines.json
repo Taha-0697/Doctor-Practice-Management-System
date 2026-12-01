@@ -1,0 +1,29 @@
+[
+  {
+    "brandName": "Panadol",
+    "genericName": "Paracetamol",
+    "formula": "Acetaminophen",
+    "strength": "500mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Augmentin",
+    "genericName": "Co-Amoxiclav",
+    "formula": "Amoxicillin + Clavulanic Acid",
+    "strength": "625mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Brufen",
+    "genericName": "Ibuprofen",
+    "formula": "Ibuprofen",
+    "strength": "400mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  }
+]

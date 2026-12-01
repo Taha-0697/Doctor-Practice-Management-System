@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@source "../../../../packages/ui/src";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  background-color: #fafafa;
+  color: #09090b;
+}
+
+.dark body {
+  background-color: #09090b;
+  color: #fafafa;
+}
+
+.dark h1,
+.dark h2,
+.dark h3 {
+  color: #fafafa;
+}
+
+.dark p {
+  color: #a1a1aa;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

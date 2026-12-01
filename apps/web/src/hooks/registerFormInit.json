@@ -1,0 +1,23 @@
+{
+  "fullName": "",
+  "licenseNo": "",
+  "qualifications": "",
+  "degreeInstitution": "",
+  "residency": "",
+  "yearsExperience": "0",
+  "photoUrl": "",
+  "email": "",
+  "phone": "",
+  "password": "",
+  "hospitalName": "",
+  "hospitalArea": "",
+  "hospitalAddress": "",
+  "hospitalPhone": "",
+  "fee": "1500",
+  "dailyMax": "20",
+  "startTime": "17:00",
+  "endTime": "21:00",
+  "doctorId": "",
+  "doctorName": ""
+}
+

@@ -1,0 +1,13 @@
+{
+  "name": "@dpms/ui",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@dpms/config": "*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}

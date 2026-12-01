@@ -1,0 +1,22 @@
+export const en = {
+  appName: "Doctor Practice Management",
+  selectHospital: "Which hospital are you working at?",
+  dashboard: "Dashboard",
+  hospitals: "Hospitals",
+  appointments: "Appointments",
+  patients: "Patients",
+  prescriptions: "Prescriptions",
+  earnings: "Earnings",
+  assistants: "Assistants",
+  videos: "Awareness Videos",
+  settings: "Settings",
+  extraBadge: "Extra",
+  limitReached: "Daily maximum reached. Confirm to add as an extra appointment?",
+  allergyWarning: "Allergy warning: medicine matches recorded patient allergy!",
+  grossFees: "Gross Fees",
+  hospitalShare: "Hospital Share",
+  doctorShare: "Doctor Share",
+  assistantCost: "Assistant Cost",
+  netIncome: "Net Income",
+} as const;
+

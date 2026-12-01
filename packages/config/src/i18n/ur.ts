@@ -1,0 +1,22 @@
+export const ur = {
+  appName: "ڈاکٹر پریکٹس مینجمنٹ",
+  selectHospital: "آپ کس ہسپتال میں کام کر رہے ہیں؟",
+  dashboard: "ڈیش بورڈ",
+  hospitals: "ہسپتال",
+  appointments: "اپائنٹمنٹس",
+  patients: "مریض",
+  prescriptions: "نسخے",
+  earnings: "آمدنی",
+  assistants: "اسسٹنٹس",
+  videos: "آگاہی ویڈیوز",
+  settings: "ترتیبات",
+  extraBadge: "اضافی",
+  limitReached: "روزانہ کی حد پوری ہو گئی۔ کیا آپ اضافی اپائنٹمنٹ شامل کرنا چاہتے ہیں؟",
+  allergyWarning: "الرجی انتباہ: یہ دوا مریض کی الرجی سے میل کھاتی ہے!",
+  grossFees: "کل فیس",
+  hospitalShare: "ہسپتال کا حصہ",
+  doctorShare: "ڈاکٹر کا حصہ",
+  assistantCost: "اسسٹنٹ لاگت",
+  netIncome: "خالص آمدنی",
+} as const;
+

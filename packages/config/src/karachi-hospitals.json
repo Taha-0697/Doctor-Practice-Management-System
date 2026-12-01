@@ -1,0 +1,438 @@
+[
+  {
+    "name": "Aga Khan University Hospital (AKUH)",
+    "type": "Hospital",
+    "area": "Stadium Road",
+    "address": "National Stadium Rd, Karachi",
+    "phone": "021-111-911-911"
+  },
+  {
+    "name": "Liaquat National Hospital",
+    "type": "Hospital",
+    "area": "Stadium Road",
+    "address": "National Stadium Rd, Karachi",
+    "phone": "021-111-456-456"
+  },
+  {
+    "name": "South City Hospital",
+    "type": "Hospital",
+    "area": "Clifton",
+    "address": "St-1, Block 3 Clifton, Karachi",
+    "phone": "021-35862301"
+  },
+  {
+    "name": "Dr. Ziauddin Hospital (Clifton)",
+    "type": "Hospital",
+    "area": "Clifton",
+    "address": "4/B Shahrah-e-Ghalib, Block 6 Clifton, Karachi",
+    "phone": "021-35862937"
+  },
+  {
+    "name": "Dr. Ziauddin Hospital (North Nazimabad)",
+    "type": "Hospital",
+    "area": "North Nazimabad",
+    "address": "Block B, North Nazimabad, Karachi",
+    "phone": "021-36648237"
+  },
+  {
+    "name": "Dr. Ziauddin Hospital (Korangi)",
+    "type": "Hospital",
+    "area": "Korangi",
+    "address": "Plot 33, Sector 15, Korangi Industrial Area, Karachi",
+    "phone": "021-35061501"
+  },
+  {
+    "name": "Dr. Ziauddin Hospital (Keamari)",
+    "type": "Hospital",
+    "area": "Keamari",
+    "address": "Kemari, Karachi",
+    "phone": "021-32851881"
+  },
+  {
+    "name": "Tabba Heart Institute",
+    "type": "Hospital",
+    "area": "Federal B Area",
+    "address": "St-01, Block 2, F.B Area, Karachi",
+    "phone": "021-111-844-844"
+  },
+  {
+    "name": "The Indus Hospital (Korangi)",
+    "type": "Hospital",
+    "area": "Korangi",
+    "address": "Plot C-76, Sector 31/5, Korangi Crossing, Karachi",
+    "phone": "021-35112709"
+  },
+  {
+    "name": "Jinnah Postgraduate Medical Centre (JPMC)",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Rafiqui Shaheed Rd, Karachi",
+    "phone": "021-99201300"
+  },
+  {
+    "name": "Dr. Ruth K.M. Pfau Civil Hospital",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Mission Rd, New Labour Colony, Karachi",
+    "phone": "021-99215740"
+  },
+  {
+    "name": "National Institute of Child Health (NICH)",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Rafiqui Shaheed Rd, Karachi",
+    "phone": "021-99201261"
+  },
+  {
+    "name": "National Institute of Cardiovascular Diseases (NICVD)",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Rafiqui Shaheed Rd, Karachi",
+    "phone": "021-99201271"
+  },
+  {
+    "name": "SIUT (Sindh Institute of Urology & Transplantation)",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Chand Bibi Rd, Karachi",
+    "phone": "021-99215752"
+  },
+  {
+    "name": "Patel Hospital",
+    "type": "Hospital",
+    "area": "Gulshan-e-Iqbal",
+    "address": "St-18, Block 4, Gulshan-e-Iqbal, Karachi",
+    "phone": "021-111-174-174"
+  },
+  {
+    "name": "OMI Hospital (Orthopaedic & Medical Institute)",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "89/1 Depot Lines, M.A. Jinnah Rd, Karachi",
+    "phone": "021-32258075"
+  },
+  {
+    "name": "Saifee Hospital",
+    "type": "Hospital",
+    "area": "North Nazimabad",
+    "address": "St-1, Block F, North Nazimabad, Karachi",
+    "phone": "021-36789400"
+  },
+  {
+    "name": "Imam Clinic & General Hospital",
+    "type": "Clinic",
+    "area": "North Nazimabad",
+    "address": "Block L, North Nazimabad, Karachi",
+    "phone": "021-36642455"
+  },
+  {
+    "name": "Mamji Hospital",
+    "type": "Hospital",
+    "area": "Federal B Area",
+    "address": "C-19, Block 17, F.B Area, Karachi",
+    "phone": "021-36345251"
+  },
+  {
+    "name": "Medicare Cardiac & General Hospital",
+    "type": "Hospital",
+    "area": "Bahadurabad",
+    "address": "22-23 Shaheed-e-Millat Rd, Karachi",
+    "phone": "021-34931886"
+  },
+  {
+    "name": "Darul Sehat Hospital",
+    "type": "Hospital",
+    "area": "Gulistan-e-Johar",
+    "address": "St-19, Block 15, Gulistan-e-Johar, Karachi",
+    "phone": "021-111-744-744"
+  },
+  {
+    "name": "National Medical Centre (NMC)",
+    "type": "Hospital",
+    "area": "DHA",
+    "address": "A-5/A, Phase 1 DHA, Korangi Rd, Karachi",
+    "phone": "021-35380000"
+  },
+  {
+    "name": "Burhani Hospital",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Faiz Muhammad Fateh Ali Rd, Saddar, Karachi",
+    "phone": "021-32620411"
+  },
+  {
+    "name": "Habib Medical Centre",
+    "type": "Clinic",
+    "area": "Gulshan-e-Iqbal",
+    "address": "Block 13-A, Gulshan-e-Iqbal, Karachi",
+    "phone": "021-34982112"
+  },
+  {
+    "name": "Park Lane Hospital",
+    "type": "Hospital",
+    "area": "Clifton",
+    "address": "Block 5 Clifton, Karachi",
+    "phone": "021-35833330"
+  },
+  {
+    "name": "Altamash General Hospital",
+    "type": "Hospital",
+    "area": "Clifton",
+    "address": "ST-2, Block 1 Clifton, Karachi",
+    "phone": "021-35830240"
+  },
+  {
+    "name": "Taj Medical Complex",
+    "type": "Clinic",
+    "area": "Saddar",
+    "address": "M.A. Jinnah Rd, Saddar, Karachi",
+    "phone": "021-32784401"
+  },
+  {
+    "name": "Baqai Medical University Hospital",
+    "type": "Hospital",
+    "area": "Gadap",
+    "address": "Super Highway, Near Toll Plaza, Karachi",
+    "phone": "021-34410293"
+  },
+  {
+    "name": "Creek General Hospital",
+    "type": "Hospital",
+    "area": "Korangi Creek",
+    "address": "Korangi Creek Rd, Karachi",
+    "phone": "021-35090801"
+  },
+  {
+    "name": "Sindh Rangers Hospital",
+    "type": "Hospital",
+    "area": "North Nazimabad",
+    "address": "Block A, North Nazimabad, Karachi",
+    "phone": "021-36674521"
+  },
+  {
+    "name": "PNS Shifa Hospital",
+    "type": "Hospital",
+    "area": "DHA",
+    "address": "Korangi Rd, Phase 2 DHA, Karachi",
+    "phone": "021-48506000"
+  },
+  {
+    "name": "Memon Medical Institute Hospital (MMI)",
+    "type": "Hospital",
+    "area": "Safoora",
+    "address": "Hyder Buksh Gabol Rd, Safoora Chowrangi, Karachi",
+    "phone": "021-34691147"
+  },
+  {
+    "name": "Kutiyana Memon Hospital",
+    "type": "Hospital",
+    "area": "Kharadar",
+    "address": "G. Allana Rd, Kharadar, Karachi",
+    "phone": "021-32310722"
+  },
+  {
+    "name": "Anklesaria Nursing Home",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Agha Khan III Rd, Garden, Karachi",
+    "phone": "021-32720371"
+  },
+  {
+    "name": "Fatimiyah Hospital",
+    "type": "Hospital",
+    "area": "Soldier Bazar",
+    "address": "Britto Rd, Soldier Bazar, Karachi",
+    "phone": "021-32229621"
+  },
+  {
+    "name": "Kharadar General Hospital",
+    "type": "Hospital",
+    "area": "Kharadar",
+    "address": "Agha Khan Rd, Kharadar, Karachi",
+    "phone": "021-32510113"
+  },
+  {
+    "name": "Dow University Hospital (Ojha Campus)",
+    "type": "Hospital",
+    "area": "Gulzar-e-Hijri",
+    "address": "SUPARCO Rd, Gulzar-e-Hijri, Karachi",
+    "phone": "021-38771111"
+  },
+  {
+    "name": "Abbasi Shaheed Hospital",
+    "type": "Hospital",
+    "area": "Nazimabad",
+    "address": "Block M, North Nazimabad, Karachi",
+    "phone": "021-99260400"
+  },
+  {
+    "name": "Lady Dufferin Hospital",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "Chand Bibi Rd, Karachi",
+    "phone": "021-32732391"
+  },
+  {
+    "name": "Jamal Noor Hospital",
+    "type": "Hospital",
+    "area": "PECHS",
+    "address": "Block 2 PECHS, Shahrah-e-Quaideen, Karachi",
+    "phone": "021-34553121"
+  },
+  {
+    "name": "Hashmanis Hospital (Saddar)",
+    "type": "Hospital",
+    "area": "Saddar",
+    "address": "JM-75, Jacob Lines, M.A. Jinnah Rd, Karachi",
+    "phone": "021-111-143-143"
+  },
+  {
+    "name": "Chiniot General Hospital",
+    "type": "Hospital",
+    "area": "Korangi",
+    "address": "Sector 41-B, Korangi 2 1/2, Karachi",
+    "phone": "021-35063182"
+  },
+  {
+    "name": "Aga Khan Hospital for Women (Karimabad)",
+    "type": "Hospital",
+    "area": "Karimabad",
+    "address": "Block 3, F.B Area, Karimabad, Karachi",
+    "phone": "021-36826861"
+  },
+  {
+    "name": "Aga Khan Hospital for Women (Garden)",
+    "type": "Hospital",
+    "area": "Garden",
+    "address": "Garden East, Karachi",
+    "phone": "021-32234383"
+  },
+  {
+    "name": "Al-Mustafa Medical Centre",
+    "type": "Clinic",
+    "area": "Gulshan-e-Iqbal",
+    "address": "Block 13-C, Gulshan-e-Iqbal, Karachi",
+    "phone": "021-34994022"
+  },
+  {
+    "name": "Hill Park General Hospital",
+    "type": "Hospital",
+    "area": "PECHS",
+    "address": "Shaheed-e-Millat Rd, PECHS, Karachi",
+    "phone": "021-34535401"
+  },
+  {
+    "name": "Holy Family Hospital",
+    "type": "Hospital",
+    "area": "Soldier Bazar",
+    "address": "Soldier Bazar No 1, Karachi",
+    "phone": "021-32258991"
+  },
+  {
+    "name": "Mid City Hospital",
+    "type": "Hospital",
+    "area": "Clifton",
+    "address": "Block 9 Clifton, Karachi",
+    "phone": "021-35375101"
+  },
+  {
+    "name": "Asghar Hospital",
+    "type": "Hospital",
+    "area": "North Nazimabad",
+    "address": "Block A, North Nazimabad, Karachi",
+    "phone": "021-36638901"
+  },
+  {
+    "name": "Ao Clinic",
+    "type": "Clinic",
+    "area": "North Nazimabad",
+    "address": "4-K/12, Nazimabad No 4, Karachi",
+    "phone": "021-36619101"
+  },
+  {
+    "name": "Noor-e-Sahar Clinic",
+    "type": "Clinic",
+    "area": "North Nazimabad",
+    "address": "Block H, North Nazimabad, Karachi",
+    "phone": "021-36641234"
+  },
+  {
+    "name": "Korangi Landhi Medical Centre",
+    "type": "Clinic",
+    "area": "Korangi",
+    "address": "Sector 35-B, Korangi No 4, Karachi",
+    "phone": "021-35052211"
+  },
+  {
+    "name": "Al-Khidmat Hospital (Korangi)",
+    "type": "Hospital",
+    "area": "Korangi",
+    "address": "Korangi No 5, Karachi",
+    "phone": "021-35061199"
+  },
+  {
+    "name": "NIBD (National Institute of Blood Disease)",
+    "type": "Hospital",
+    "area": "Gulshan-e-Iqbal",
+    "address": "St-2/A, Block 17, Gulshan-e-Iqbal, Karachi",
+    "phone": "021-34821502"
+  },
+  {
+    "name": "Samad Clinic",
+    "type": "Clinic",
+    "area": "Gulshan-e-Iqbal",
+    "address": "Block 13-D, Gulshan-e-Iqbal, Karachi",
+    "phone": "021-34971122"
+  },
+  {
+    "name": "Johar Medicare Complex",
+    "type": "Clinic",
+    "area": "Gulistan-e-Johar",
+    "address": "Block 14, Gulistan-e-Johar, Karachi",
+    "phone": "021-34614455"
+  },
+  {
+    "name": "Al-Falah Medical Clinic (Johar)",
+    "type": "Clinic",
+    "area": "Gulistan-e-Johar",
+    "address": "Block 7, Gulistan-e-Johar, Karachi",
+    "phone": "021-34015566"
+  },
+  {
+    "name": "Safoora Medical & Maternity Clinic",
+    "type": "Clinic",
+    "area": "Safoora",
+    "address": "Main University Rd, Safoora Chowrangi, Karachi",
+    "phone": "021-34692211"
+  },
+  {
+    "name": "Al-Noor Clinic (Safoora)",
+    "type": "Clinic",
+    "area": "Safoora",
+    "address": "Scheme 33, Near Safoora Goth, Karachi",
+    "phone": "021-34693344"
+  },
+  {
+    "name": "Kiran Hospital (Mosamiyat)",
+    "type": "Hospital",
+    "area": "Mosamiyat",
+    "address": "Main University Rd, Mosamiyat, Karachi",
+    "phone": "021-99261601"
+  },
+  {
+    "name": "Al-Shifa Clinic (Mosamiyat)",
+    "type": "Clinic",
+    "area": "Mosamiyat",
+    "address": "Block 1, Gulzar-e-Hijri, Mosamiyat, Karachi",
+    "phone": "021-34651100"
+  },
+  { "name": "The Modern Hospital (TMH)", "type": "Hospital", "area": "Gulshan-e-Iqbal", "address": "Block 7, Main University Rd, Opp Safari Park, Gulshan-e-Iqbal, Karachi", "phone": "021-34822211" },
+  { "name": "Al-Mustafa Hospital (Gulshan)", "type": "Hospital", "area": "Gulshan-e-Iqbal", "address": "ST-1, Block 13-C, Main University Rd, Gulshan-e-Iqbal, Karachi", "phone": "021-34982001" },
+  { "name": "Midciti Hospital (Gulshan)", "type": "Hospital", "area": "Gulshan-e-Iqbal", "address": "ST-02/A, Block 17, Gulshan-e-Iqbal, Karachi", "phone": "021-34812020" },
+  { "name": "Rab Medical Center", "type": "Hospital", "area": "Gulshan-e-Iqbal", "address": "Block 13-A, Main University Rd, Gulshan-e-Iqbal, Karachi", "phone": "021-34966100" },
+  { "name": "Taj Consultants Clinics", "type": "Clinic", "area": "Gulshan-e-Iqbal", "address": "Block 3, Gulshan Chowrangi, Rashid Minhas Rd, Gulshan-e-Iqbal, Karachi", "phone": "021-34974455" },
+  { "name": "Karachi Medical Complex (KMC)", "type": "Clinic", "area": "Gulshan-e-Iqbal", "address": "Block 16, Gulshan-e-Iqbal, Karachi", "phone": "021-34985511" },
+  { "name": "Razia Sultana Medical Centre", "type": "Clinic", "area": "Gulshan-e-Iqbal", "address": "Block 1, Gulshan-e-Iqbal, Karachi", "phone": "021-34814422" },
+  { "name": "Shahzad Eye Hospital", "type": "Hospital", "area": "Gulshan-e-Iqbal", "address": "Block 16, Gulshan-e-Iqbal, Karachi", "phone": "021-34963311" },
+  { "name": "Transformation Wellness Clinic", "type": "Clinic", "area": "Gulshan-e-Iqbal", "address": "Jofa Towers, SB-23, Block 13-C, University Rd, Gulshan-e-Iqbal, Karachi", "phone": "021-34981199" }
+]

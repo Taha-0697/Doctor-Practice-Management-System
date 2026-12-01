@@ -1,0 +1,23 @@
+{
+  "name": "doctor-practice-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=apps/web run build",
+    "lint:lines": "node scripts/check-line-limit.mjs",
+    "test": "node --test packages/services/tests/*.test.mjs",
+    "db:generate": "npm --workspace=packages/db run generate",
+    "db:migrate": "npm --workspace=packages/db run migrate",
+    "db:seed": "npm --workspace=packages/db run seed"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2"
+  }
+}
+
