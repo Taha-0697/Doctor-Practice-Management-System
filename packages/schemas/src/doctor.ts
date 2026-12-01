@@ -1,12 +1,20 @@
 import { z } from "zod";
 
+const optStr = z.string().nullable().optional();
+
 export const doctorProfileSchema = z.object({
   fullName: z.string().min(2),
   licenseNo: z.string().min(2),
-  qualifications: z.string().optional(),
-  degreeInstitution: z.string().optional(),
-  residency: z.string().optional(),
-  yearsExperience: z.number().int().min(0).default(0),
-  bio: z.string().optional(),
-  photoUrl: z.string().optional(),
+  qualifications: optStr,
+  degreeInstitution: optStr,
+  residency: optStr,
+  specialties: optStr,
+  contactPhone: optStr,
+  yearsExperience: z.number().int().min(0).nullable().optional(),
+  slotDurationMins: z.number().int().min(5).max(120).nullable().optional(),
+  acceptingAppointments: z.boolean().optional(),
+  bio: optStr,
+  photoUrl: optStr,
+  letterheadUrl: optStr,
+  rxTemplateUrl: optStr,
 });

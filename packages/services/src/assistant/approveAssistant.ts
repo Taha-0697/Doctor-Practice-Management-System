@@ -1,9 +1,17 @@
-import { and, db, assistants, assistantHospitals, users, eq } from "@dpms/db";
+import { and, db, assistants, users, eq } from "@dpms/db";
+import { upsertHospitalPay } from "./upsertHospitalPay";
+
+type ApproveInput = {
+  payType: string;
+  payAmount: number;
+  hospitalId?: string;
+  hospitalIds: string[];
+};
 
 export async function approveAssistant(
   doctorId: string,
   assistantId: string,
-  input: { payType: string; payAmount: number; hospitalIds: string[] },
+  input: ApproveInput,
 ) {
   const [existing] = await db
     .select()
@@ -12,7 +20,6 @@ export async function approveAssistant(
       and(eq(assistants.id, assistantId), eq(assistants.doctorId, doctorId)),
     );
   if (!existing) throw new Error("Assistant not found");
-
   await db
     .update(users)
     .set({ isActive: true })
@@ -22,12 +29,12 @@ export async function approveAssistant(
     .set({ isActive: true, payType: input.payType, payAmount: input.payAmount })
     .where(eq(assistants.id, assistantId))
     .returning();
-
-  for (const hospitalId of input.hospitalIds) {
-    await db
-      .insert(assistantHospitals)
-      .values({ assistantId, hospitalId })
-      .onConflictDoNothing();
-  }
+  const ids = new Set(
+    input.hospitalId
+      ? [input.hospitalId, ...input.hospitalIds]
+      : input.hospitalIds,
+  );
+  for (const hid of ids)
+    await upsertHospitalPay(assistantId, hid, input.payType, input.payAmount);
   return updated;
 }

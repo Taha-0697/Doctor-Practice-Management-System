@@ -1,26 +1,25 @@
 import React from "react";
-import { Badge, Card, DataTable } from "@dpms/ui";
+import { useQueryClient } from "@tanstack/react-query";
+import { Card, DataTable } from "@dpms/ui";
+import { apiFetch } from "@dpms/api-client";
+import { apptColumns } from "./appointmentCols";
 
 export function AppointmentQueueCard({
   rows,
 }: {
   rows: Array<Record<string, unknown>>;
 }) {
+  const qc = useQueryClient();
+  const onStatus = async (id: string, status: string) => {
+    await apiFetch(`/api/appointments/${id}`, {
+      method: "PATCH",
+      body: JSON.stringify({ status }),
+    });
+    qc.invalidateQueries({ queryKey: ["appointments"] });
+  };
   return (
     <Card title="Scheduled Queue">
-      <DataTable
-        columns={[
-          { key: "queueNo", label: "Queue" },
-          { key: "status", label: "Status" },
-          {
-            key: "isExtra",
-            label: "Flag",
-            render: (r) =>
-              r.isExtra ? <Badge tone="warn">Extra</Badge> : "Normal",
-          },
-        ]}
-        rows={rows}
-      />
+      <DataTable columns={apptColumns(onStatus)} rows={rows} />
     </Card>
   );
 }

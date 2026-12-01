@@ -27,6 +27,7 @@ export const directoryHospitalSchema = z.object({
 export const approveAssistantSchema = z.object({
   payType: z.enum(["fixed", "per_appointment", "both"]),
   payAmount: z.number().int().nonnegative(),
+  hospitalId: z.string().uuid().optional(),
   hospitalIds: z.array(z.string().uuid()).default([]),
 });
 

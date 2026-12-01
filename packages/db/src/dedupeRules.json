@@ -1,0 +1,40 @@
+[
+  ["specializations", ["LOWER(TRIM({a}.name))"]],
+  ["medicine_sources", ["LOWER(TRIM({a}.name))"]],
+  [
+    "medicines",
+    [
+      "LOWER(TRIM({a}.brand_name))",
+      "LOWER(TRIM({a}.generic_name))",
+      "LOWER(TRIM({a}.strength))"
+    ]
+  ],
+  ["hospital_directory", ["LOWER(TRIM({a}.name))"]],
+  ["users", ["LOWER(TRIM({a}.email))", "TRIM({a}.phone)"]],
+  ["doctors", ["{a}.user_id"]],
+  ["doctor_specializations", ["{a}.doctor_id", "{a}.specialization_id"]],
+  ["doctor_socials", ["{a}.doctor_id", "{a}.platform"]],
+  ["hospitals", ["{a}.doctor_id", "LOWER(TRIM({a}.name))"]],
+  [
+    "hospital_timings",
+    ["{a}.hospital_id", "{a}.weekday", "{a}.start_time", "{a}.end_time"]
+  ],
+  ["hospital_terms", ["{a}.hospital_id"]],
+  ["hospital_care_areas", ["{a}.hospital_id", "{a}.area"]],
+  ["assistants", ["{a}.user_id"]],
+  ["assistant_hospitals", ["{a}.assistant_id", "{a}.hospital_id"]],
+  ["patients", ["{a}.doctor_id", "{a}.nic", "{a}.mobile"]],
+  [
+    "appointments",
+    [
+      "{a}.doctor_id",
+      "{a}.hospital_id",
+      "{a}.patient_id",
+      "DATE({a}.starts_at)"
+    ]
+  ],
+  ["visits", ["{a}.appointment_id"]],
+  ["prescriptions", ["{a}.visit_id"]],
+  ["prescription_templates", ["{a}.doctor_id", "LOWER(TRIM({a}.name))"]],
+  ["awareness_videos", ["{a}.doctor_id", "LOWER(TRIM({a}.title))"]]
+]

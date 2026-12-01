@@ -4,9 +4,12 @@ import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
 import { MobileDrawer } from "@/components/MobileDrawer";
 import { NavLinks } from "@/components/NavLinks";
+import { useRole } from "@/hooks/useRole";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const [open, setOpen] = useState(false);
+  const role = useRole();
+  const canSwitch = role === "doctor" || role === "assistant";
 
   return (
     <div className="flex min-h-screen bg-slate-50/70 dark:bg-slate-950">
@@ -15,12 +18,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <span className="text-base font-bold text-teal-700 dark:text-teal-400">
             DPMS Care
           </span>
-          <Link
-            href="/select-hospital"
-            className="rounded-lg bg-teal-50 px-2 py-1 text-xs font-semibold text-teal-700 dark:bg-teal-900/40 dark:text-teal-300"
-          >
-            Switch
-          </Link>
+          {canSwitch && (
+            <Link
+              href="/select-hospital"
+              className="rounded-lg bg-teal-50 px-2 py-1 text-xs font-semibold text-teal-700 dark:bg-teal-900/40 dark:text-teal-300"
+            >
+              Switch
+            </Link>
+          )}
         </div>
         <NavLinks />
       </aside>

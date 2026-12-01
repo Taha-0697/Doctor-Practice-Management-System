@@ -35,7 +35,7 @@ export function AssistantDoctorPicker({
         query={q}
         onQueryChange={setQ}
         items={docs}
-        renderLabel={(d) => `Dr. ${d.fullName} (${d.licenseNo})`}
+        renderLabel={(d) => `${d.fullName} (${d.licenseNo})`}
         onSelect={pick}
         placeholder="Type your Doctor's name..."
       />

@@ -6,7 +6,9 @@ export const bookAppointmentSchema = z.object({
   patientId: z.string().uuid(),
   startsAt: z.string().datetime(),
   confirmExtra: z.boolean().default(false),
+  feeAmount: z.number().int().min(0).optional(),
   discountAmount: z.number().int().min(0).default(0),
+  promoPercent: z.number().int().min(0).max(100).default(0),
 });
 
 export const updateAppointmentStatusSchema = z.object({
@@ -14,4 +16,3 @@ export const updateAppointmentStatusSchema = z.object({
 });
 
 export type BookAppointmentInput = z.infer<typeof bookAppointmentSchema>;
-

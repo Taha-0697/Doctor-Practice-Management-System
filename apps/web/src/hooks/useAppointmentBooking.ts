@@ -1,46 +1,49 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   useAppointments,
   useBookAppointment,
   useHospitals,
   usePatientsSearch,
 } from "@dpms/api-client";
+import {
+  buildBookingBody,
+  INIT_BOOK,
+  INIT_FEE,
+  readBookingPatient,
+  type FeeOpts,
+} from "./bookingFee";
 
 export function useAppointmentBooking() {
-  const [query, setQuery] = useState("");
-  const [patientId, setPatientId] = useState("");
-  const [slot, setSlot] = useState("09:00");
-  const [confirmOpen, setConfirmOpen] = useState(false);
+  const [s, setS] = useState(INIT_BOOK);
+  const [feeOpts, setFeeOpts] = useState<FeeOpts>(INIT_FEE);
   const { data: hospitals = [] } = useHospitals();
-  const { data: patients = [] } = usePatientsSearch(query);
+  const { data: patients = [] } = usePatientsSearch(s.query);
   const { data: appts = [] } = useAppointments();
   const book = useBookAppointment();
+  const set =
+    <K extends keyof typeof s>(k: K) =>
+    (v: (typeof s)[K]) =>
+      setS((p) => ({ ...p, [k]: v }));
 
-  async function submitBooking(confirmExtra: boolean) {
-    const hospitalId = String(hospitals[0]?.id ?? "");
-    const startsAt = `${new Date().toISOString().slice(0, 10)}T${slot}:00.000Z`;
-    const res = await book.mutateAsync({
-      hospitalId,
-      patientId,
-      startsAt,
-      confirmExtra,
-      discountAmount: 0,
-    });
-    setConfirmOpen(Boolean(res.requiresExtraConfirmation));
-  }
+  useEffect(() => {
+    const r = readBookingPatient();
+    if (r.pid) setS((p) => ({ ...p, patientId: r.pid, query: r.name }));
+  }, []);
 
+  const submitBooking = async (extra: boolean) => {
+    const res = await book.mutateAsync(
+      buildBookingBody(hospitals, s, feeOpts, extra),
+    );
+    set("confirmOpen")(Boolean(res.requiresExtraConfirmation));
+  };
   return {
-    query,
-    setQuery,
-    patientId,
-    setPatientId,
-    slot,
-    setSlot,
-    confirmOpen,
-    setConfirmOpen,
-    patients: patients as Array<{ id: string; name: string; mobile: string }>,
-    appts: appts as Array<Record<string, unknown>>,
+    s,
+    set,
+    feeOpts,
+    setFeeOpts,
     submitBooking,
+    patients: patients as never[],
+    appts: appts as never[],
   };
 }

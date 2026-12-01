@@ -3,35 +3,38 @@ import React from "react";
 import { useParams } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
 import { AppShell } from "@/components/AppShell";
-import { Card, FileUploader } from "@dpms/ui";
+import { PatientDocsCard } from "@/components/PatientDocsCard";
+import { PatientRxCard } from "@/components/PatientRxCard";
+import { PatientVisitsCard } from "@/components/PatientVisitsCard";
+import type { PatientTimeline } from "@/components/patientTypes";
 import { apiFetch } from "@dpms/api-client";
 
 export default function PatientDetailPage() {
   const { id } = useParams<{ id: string }>();
   const { data } = useQuery({
     queryKey: ["patient-timeline", id],
-    queryFn: () => apiFetch<{ patient: Record<string, string>; visits: Array<Record<string, string>> }>(`/api/patients/${id}/timeline`),
+    queryFn: () => apiFetch<PatientTimeline>(`/api/patients/${id}/timeline`),
   });
-
+  const p = data?.patient;
   return (
     <AppShell>
-      <h1 className="mb-4 text-2xl font-bold text-slate-900">{data?.patient?.name ?? "Patient Record"}</h1>
+      <div className="mb-4">
+        <h1 className="text-2xl font-bold">{p?.name ?? "Patient Record"}</h1>
+        {p && (
+          <p className="text-xs text-slate-500">
+            MR#: {p.recordNumber} | Mobile: {p.mobile} | Blood:{" "}
+            {p.bloodGroup ?? "-"} | Allergies: {p.allergies ?? "None"}
+          </p>
+        )}
+      </div>
       <div className="grid gap-6 lg:grid-cols-2">
-        <Card title="Visit Timeline">
-          <div className="space-y-3">
-            {(data?.visits ?? []).map((v) => (
-              <div key={v.id} className="rounded-lg border border-slate-200 p-3 text-sm">
-                <p className="font-semibold">{v.diagnosis ?? "Visit"}</p>
-                <p className="text-slate-600">{v.notes}</p>
-              </div>
-            ))}
-          </div>
-        </Card>
-        <Card title="Medical Documents (PDF / X-Ray)">
-          <FileUploader label="Upload Lab Report or X-Ray" onFile={(f) => console.log("Upload", f.name)} />
-        </Card>
+        <PatientVisitsCard
+          visits={data?.visits ?? []}
+          appts={data?.appointments ?? []}
+        />
+        <PatientRxCard prescriptions={data?.prescriptions ?? []} />
+        <PatientDocsCard patientId={id} docs={data?.documents ?? []} />
       </div>
     </AppShell>
   );
 }
-

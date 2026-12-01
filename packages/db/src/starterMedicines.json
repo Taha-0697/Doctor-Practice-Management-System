@@ -9,10 +9,37 @@
     "isEssential": true
   },
   {
-    "brandName": "Augmentin",
-    "genericName": "Co-Amoxiclav",
-    "formula": "Amoxicillin + Clavulanic Acid",
-    "strength": "625mg",
+    "brandName": "Panadol Extra",
+    "genericName": "Paracetamol + Caffeine",
+    "formula": "Acetaminophen 500mg + Caffeine 65mg",
+    "strength": "565mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Calpol",
+    "genericName": "Paracetamol",
+    "formula": "Acetaminophen",
+    "strength": "120mg/5ml",
+    "form": "Syrup",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Disprin",
+    "genericName": "Aspirin",
+    "formula": "Acetylsalicylic Acid",
+    "strength": "300mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Loprin",
+    "genericName": "Aspirin",
+    "formula": "Acetylsalicylic Acid",
+    "strength": "75mg",
     "form": "Tablet",
     "verified": true,
     "isEssential": true
@@ -23,6 +50,510 @@
     "formula": "Ibuprofen",
     "strength": "400mg",
     "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Brufen",
+    "genericName": "Ibuprofen",
+    "formula": "Ibuprofen",
+    "strength": "100mg/5ml",
+    "form": "Syrup",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Voltral",
+    "genericName": "Diclofenac",
+    "formula": "Diclofenac Sodium",
+    "strength": "75mg/3ml",
+    "form": "Injection",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Cataflam",
+    "genericName": "Diclofenac Potassium",
+    "formula": "Diclofenac Potassium",
+    "strength": "50mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Nuberol Forte",
+    "genericName": "Paracetamol + Orphenadrine",
+    "formula": "Paracetamol 650mg + Orphenadrine 50mg",
+    "strength": "700mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Augmentin",
+    "genericName": "Co-Amoxiclav",
+    "formula": "Amoxicillin + Clavulanic Acid",
+    "strength": "625mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Augmentin",
+    "genericName": "Co-Amoxiclav",
+    "formula": "Amoxicillin + Clavulanic Acid",
+    "strength": "1g",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Augmentin",
+    "genericName": "Co-Amoxiclav",
+    "formula": "Amoxicillin + Clavulanic Acid",
+    "strength": "156.25mg/5ml",
+    "form": "Suspension",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Amoxil",
+    "genericName": "Amoxicillin",
+    "formula": "Amoxicillin Trihydrate",
+    "strength": "500mg",
+    "form": "Capsule",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Azomax",
+    "genericName": "Azithromycin",
+    "formula": "Azithromycin Dihydrate",
+    "strength": "500mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Claricid",
+    "genericName": "Clarithromycin",
+    "formula": "Clarithromycin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Cefspan",
+    "genericName": "Cefixime",
+    "formula": "Cefixime Trihydrate",
+    "strength": "400mg",
+    "form": "Capsule",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Ciproxin",
+    "genericName": "Ciprofloxacin",
+    "formula": "Ciprofloxacin HCl",
+    "strength": "500mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Leflox",
+    "genericName": "Levofloxacin",
+    "formula": "Levofloxacin Hemihydrate",
+    "strength": "500mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Rocephin",
+    "genericName": "Ceftriaxone",
+    "formula": "Ceftriaxone Sodium",
+    "strength": "1g",
+    "form": "Injection",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Flagyl",
+    "genericName": "Metronidazole",
+    "formula": "Metronidazole",
+    "strength": "400mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Flagyl",
+    "genericName": "Metronidazole",
+    "formula": "Metronidazole Benzoate",
+    "strength": "200mg/5ml",
+    "form": "Suspension",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Septran",
+    "genericName": "Co-Trimoxazole",
+    "formula": "Sulfamethoxazole + Trimethoprim",
+    "strength": "480mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Risek",
+    "genericName": "Omeprazole",
+    "formula": "Omeprazole",
+    "strength": "20mg",
+    "form": "Capsule",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Nexum",
+    "genericName": "Esomeprazole",
+    "formula": "Esomeprazole Magnesium",
+    "strength": "40mg",
+    "form": "Capsule",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Gaviscon",
+    "genericName": "Alginate Antacid",
+    "formula": "Sodium Alginate + Sodium Bicarbonate",
+    "strength": "120ml",
+    "form": "Syrup",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Motilium",
+    "genericName": "Domperidone",
+    "formula": "Domperidone",
+    "strength": "10mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Zofran",
+    "genericName": "Ondansetron",
+    "formula": "Ondansetron HCl",
+    "strength": "4mg/2ml",
+    "form": "Injection",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Buscopan",
+    "genericName": "Hyoscine",
+    "formula": "Hyoscine Butylbromide",
+    "strength": "10mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Imodium",
+    "genericName": "Loperamide",
+    "formula": "Loperamide HCl",
+    "strength": "2mg",
+    "form": "Capsule",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Duphalac",
+    "genericName": "Lactulose",
+    "formula": "Lactulose",
+    "strength": "3.35g/5ml",
+    "form": "Syrup",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Pedialyte",
+    "genericName": "ORS",
+    "formula": "Sodium Chloride + Potassium + Glucose",
+    "strength": "20.5g",
+    "form": "Sachet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Glucophage",
+    "genericName": "Metformin",
+    "formula": "Metformin HCl",
+    "strength": "500mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Amaryl",
+    "genericName": "Glimepiride",
+    "formula": "Glimepiride",
+    "strength": "2mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Januvia",
+    "genericName": "Sitagliptin",
+    "formula": "Sitagliptin Phosphate",
+    "strength": "100mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Lantus",
+    "genericName": "Insulin Glargine",
+    "formula": "Insulin Glargine rDNA",
+    "strength": "100IU/ml",
+    "form": "Injection",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Norvasc",
+    "genericName": "Amlodipine",
+    "formula": "Amlodipine Besylate",
+    "strength": "5mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Cozaar",
+    "genericName": "Losartan",
+    "formula": "Losartan Potassium",
+    "strength": "50mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Concor",
+    "genericName": "Bisoprolol",
+    "formula": "Bisoprolol Fumarate",
+    "strength": "5mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Lasix",
+    "genericName": "Furosemide",
+    "formula": "Furosemide",
+    "strength": "40mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Plavix",
+    "genericName": "Clopidogrel",
+    "formula": "Clopidogrel Bisulfate",
+    "strength": "75mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Lipitor",
+    "genericName": "Atorvastatin",
+    "formula": "Atorvastatin Calcium",
+    "strength": "20mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Thyronorm",
+    "genericName": "Levothyroxine",
+    "formula": "Levothyroxine Sodium",
+    "strength": "50mcg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Ventolin",
+    "genericName": "Salbutamol",
+    "formula": "Salbutamol Sulfate",
+    "strength": "100mcg",
+    "form": "Inhaler",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Singulair",
+    "genericName": "Montelukast",
+    "formula": "Montelukast Sodium",
+    "strength": "10mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Rigix",
+    "genericName": "Cetirizine",
+    "formula": "Cetirizine Dihydrochloride",
+    "strength": "10mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Clarityn",
+    "genericName": "Loratadine",
+    "formula": "Loratadine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Fexet",
+    "genericName": "Fexofenadine",
+    "formula": "Fexofenadine HCl",
+    "strength": "120mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Deltacortril",
+    "genericName": "Prednisolone",
+    "formula": "Prednisolone",
+    "strength": "5mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Ringer Lactate",
+    "genericName": "Compound Sodium Lactate",
+    "formula": "NaCl + KCl + CaCl2 + Sodium Lactate",
+    "strength": "500ml",
+    "form": "IV Fluid",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Normal Saline",
+    "genericName": "Sodium Chloride",
+    "formula": "Sodium Chloride 0.9%",
+    "strength": "500ml",
+    "form": "IV Fluid",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Cac-1000 Plus",
+    "genericName": "Calcium + Vitamin D + C",
+    "formula": "Calcium Lactate Gluconate + Vit D3 + Vit C",
+    "strength": "1000mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Surbex-Z",
+    "genericName": "Vitamin B-Complex + Zinc",
+    "formula": "Multivitamins + Zinc",
+    "strength": "1 Tab",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Neurobion",
+    "genericName": "Vitamin B1+B6+B12",
+    "formula": "Thiamine + Pyridoxine + Cyanocobalamin",
+    "strength": "100mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Sunny D",
+    "genericName": "Cholecalciferol",
+    "formula": "Vitamin D3",
+    "strength": "200000IU",
+    "form": "Capsule",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Iberet Folic",
+    "genericName": "Iron + Folic Acid + Vit C",
+    "formula": "Ferrous Sulfate + Folic Acid + B-Complex",
+    "strength": "500mg",
+    "form": "Tablet",
+    "verified": true,
+    "isEssential": true
+  },
+  {
+    "brandName": "Betnovate",
+    "genericName": "Betamethasone",
+    "formula": "Betamethasone Valerate",
+    "strength": "0.1%",
+    "form": "Cream",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Fucidin",
+    "genericName": "Fusidic Acid",
+    "formula": "Sodium Fusidate",
+    "strength": "2%",
+    "form": "Ointment",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Canesten",
+    "genericName": "Clotrimazole",
+    "formula": "Clotrimazole",
+    "strength": "1%",
+    "form": "Cream",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Vigamox",
+    "genericName": "Moxifloxacin",
+    "formula": "Moxifloxacin HCl",
+    "strength": "0.5%",
+    "form": "Eye Drops",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Otrivin",
+    "genericName": "Xylometazoline",
+    "formula": "Xylometazoline HCl",
+    "strength": "0.1%",
+    "form": "Nasal Spray",
+    "verified": true,
+    "isEssential": false
+  },
+  {
+    "brandName": "Panadol Suppository",
+    "genericName": "Paracetamol",
+    "formula": "Acetaminophen",
+    "strength": "250mg",
+    "form": "Suppository",
     "verified": true,
     "isEssential": true
   }

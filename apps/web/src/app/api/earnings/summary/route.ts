@@ -7,11 +7,14 @@ export async function GET(req: NextRequest) {
     const claims = await requireAuth(req);
     const from = req.nextUrl.searchParams.get("from") ?? undefined;
     const to = req.nextUrl.searchParams.get("to") ?? undefined;
-    const hospitalId = req.nextUrl.searchParams.get("hospitalId") ?? undefined;
+    const rawH =
+      req.nextUrl.searchParams.get("hospitalId") ||
+      req.headers.get("x-hospital-id") ||
+      undefined;
+    const hospitalId = rawH === "all" ? undefined : rawH;
     const summary = await getEarningsSummary(claims, { from, to, hospitalId });
     return NextResponse.json(summary);
   } catch (err) {
     return jsonError(err);
   }
 }
-

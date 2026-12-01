@@ -19,7 +19,7 @@ export function AdminReviewsCard({ reviews, doctors }: { reviews: Review[]; doct
       <div className="space-y-2 text-sm">
         {reviews.map((r) => (
           <div key={r.id} className="flex items-center justify-between border-b border-slate-100 pb-2 dark:border-slate-800">
-            <div><span className="font-semibold">Dr. {r.doctorName}</span> — {r.comment} <span className="text-xs text-slate-400">({r.authorName})</span></div>
+            <div><span className="font-semibold">{r.doctorName}</span> — {r.comment} <span className="text-xs text-slate-400">({r.authorName})</span></div>
             <Badge tone="success">{r.rating} ★</Badge>
           </div>
         ))}

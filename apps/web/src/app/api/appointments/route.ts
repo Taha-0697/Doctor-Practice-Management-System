@@ -6,7 +6,11 @@ import { jsonError, requireAuth } from "@/lib/auth";
 export async function GET(req: NextRequest) {
   try {
     const claims = await requireAuth(req);
-    const hospitalId = req.nextUrl.searchParams.get("hospitalId") ?? undefined;
+    const rawH =
+      req.nextUrl.searchParams.get("hospitalId") ||
+      req.headers.get("x-hospital-id") ||
+      undefined;
+    const hospitalId = rawH === "all" ? undefined : rawH;
     const date = req.nextUrl.searchParams.get("date") ?? undefined;
     const rows = await listAppointments(claims, hospitalId, date);
     return NextResponse.json(rows);
@@ -25,4 +29,3 @@ export async function POST(req: NextRequest) {
     return jsonError(err);
   }
 }
-

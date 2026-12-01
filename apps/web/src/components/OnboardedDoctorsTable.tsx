@@ -17,7 +17,7 @@ export function OnboardedDoctorsTable({
           {
             key: "fullName",
             label: "Doctor",
-            render: (r) => `Dr. ${String(r.fullName)}`,
+            render: (r) => `${String(r.fullName)}`,
           },
           { key: "licenseNo", label: "License / PMDC" },
           { key: "assistants", label: "Assistants" },

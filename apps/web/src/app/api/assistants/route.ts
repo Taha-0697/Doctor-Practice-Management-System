@@ -1,15 +1,19 @@
 import { NextRequest, NextResponse } from "next/server";
-import { db, assistants, eq } from "@dpms/db";
 import { assistantSchema } from "@dpms/schemas";
-import { createAssistant } from "@dpms/services";
+import { createAssistant, listAssistants } from "@dpms/services";
 import { jsonError, requireAuth } from "@/lib/auth";
 
 export async function GET(req: NextRequest) {
   try {
     const claims = await requireAuth(req);
     if (claims.role !== "doctor") throw new Error("Forbidden");
-    const rows = await db.select().from(assistants).where(eq(assistants.doctorId, claims.doctorId!));
-    return NextResponse.json(rows);
+    const hospitalId =
+      req.nextUrl.searchParams.get("hospitalId") ||
+      req.headers.get("x-hospital-id") ||
+      undefined;
+    return NextResponse.json(
+      await listAssistants(claims.doctorId!, hospitalId),
+    );
   } catch (err) {
     return jsonError(err);
   }
@@ -25,4 +29,3 @@ export async function POST(req: NextRequest) {
     return jsonError(err);
   }
 }
-

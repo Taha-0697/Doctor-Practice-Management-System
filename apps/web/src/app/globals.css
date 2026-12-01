@@ -4,23 +4,22 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 body {
-  background-color: #fafafa;
-  color: #09090b;
+  background: linear-gradient(180deg, #f0fdfa 0%, #f8fafc 40%, #f1f5f9 100%);
+  color: #0f172a;
 }
 
 .dark body {
-  background-color: #09090b;
-  color: #fafafa;
+  background: linear-gradient(180deg, #042f2e 0%, #09090b 35%, #020617 100%);
+  color: #f8fafc;
 }
 
 .dark h1,
 .dark h2,
 .dark h3 {
-  color: #fafafa;
+  color: #f8fafc;
 }
-
 .dark p {
-  color: #a1a1aa;
+  color: #94a3b8;
 }
 
 @media print {

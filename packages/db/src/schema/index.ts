@@ -1,6 +1,7 @@
 export * from "./users";
 export * from "./roles";
 export * from "./doctors";
+export * from "./doctorRelations";
 export * from "./doctorReviews";
 export * from "./hospitals";
 export * from "./hospitalDirectory";

@@ -7,7 +7,11 @@ export async function GET(req: NextRequest) {
   try {
     const claims = await requireAuth(req);
     const q = req.nextUrl.searchParams.get("q") ?? "";
-    const rows = await searchPatients(claims, q);
+    const hospitalId =
+      req.nextUrl.searchParams.get("hospitalId") ||
+      req.headers.get("x-hospital-id") ||
+      undefined;
+    const rows = await searchPatients(claims, q, undefined, hospitalId);
     return NextResponse.json(rows);
   } catch (err) {
     return jsonError(err);
@@ -24,4 +28,3 @@ export async function POST(req: NextRequest) {
     return jsonError(err);
   }
 }
-

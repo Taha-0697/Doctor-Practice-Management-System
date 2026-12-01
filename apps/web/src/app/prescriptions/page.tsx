@@ -1,46 +1,41 @@
 "use client";
 import React from "react";
 import { AppShell } from "@/components/AppShell";
-import { MedOption, MedicineSearchCard } from "@/components/MedicineSearchCard";
-import { PrescriptionItemEditor } from "@/components/PrescriptionItemEditor";
+import { MedOption } from "@/components/MedicineSearchCard";
 import { PrescriptionPreview } from "@/components/PrescriptionPreview";
-import { Button, Loader, RoleGate } from "@dpms/ui";
+import { RxBuilderColumn } from "@/components/RxBuilderColumn";
+import { RxHeader } from "@/components/RxHeader";
+import { RoleGate } from "@dpms/ui";
 import { useMedicinesSearch } from "@dpms/api-client";
+import { useDoctorProfile } from "@/hooks/useDoctorProfile";
 import { usePrescriptionState } from "@/hooks/usePrescriptionState";
 import { useRole } from "@/hooks/useRole";
 
 export default function PrescriptionsPage() {
   const role = useRole();
   const rx = usePrescriptionState();
+  const { profile } = useDoctorProfile(role === "doctor");
   const { data: meds = [], isLoading } = useMedicinesSearch(rx.medQuery);
-
   return (
     <AppShell>
       <RoleGate role={role} allow={["doctor"]}>
-        <div className="no-print mb-6 flex items-center justify-between">
-          <h1 className="text-2xl font-bold">Prescription Writer</h1>
-          <Button onClick={() => window.print()}>Print / Save PDF</Button>
-        </div>
+        <RxHeader
+          onSave={() => rx.savePrescription(false)}
+          msg={rx.msg}
+          err={rx.err}
+        />
         <div className="grid gap-6 lg:grid-cols-2">
-          <div className="space-y-4">
-            <MedicineSearchCard
-              query={rx.medQuery}
-              onQueryChange={rx.setMedQuery}
-              meds={meds as MedOption[]}
-              onAddMed={rx.addMed}
-              notes={rx.notes}
-              onNotesChange={rx.setNotes}
-            />
-            {isLoading && <Loader label="Searching medicines..." />}
-            {rx.items.map((it, idx) => (
-              <PrescriptionItemEditor
-                key={idx}
-                item={it}
-                onChange={(n) => rx.updateItem(idx, n)}
-              />
-            ))}
-          </div>
-          <PrescriptionPreview items={rx.items} notes={rx.notes} />
+          <RxBuilderColumn
+            rx={rx}
+            meds={meds as MedOption[]}
+            isLoading={isLoading}
+          />
+          <PrescriptionPreview
+            items={rx.items}
+            notes={rx.notes}
+            letterheadUrl={profile?.letterheadUrl}
+            rxTemplateUrl={profile?.rxTemplateUrl}
+          />
         </div>
       </RoleGate>
     </AppShell>

@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
-import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { ActiveHospitalLink } from "@/components/ActiveHospitalLink";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { clearSession } from "@/hooks/useSessionGuard";
 
@@ -19,12 +19,7 @@ export function AppHeader({ onMenu }: { onMenu: () => void }) {
         Practice Suite
       </span>
       <div className="flex items-center gap-2">
-        <Link
-          href="/select-hospital"
-          className="rounded-xl border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:text-slate-200"
-        >
-          Active Hospital
-        </Link>
+        <ActiveHospitalLink />
         <ThemeToggle />
         <button
           type="button"

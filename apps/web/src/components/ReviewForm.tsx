@@ -14,7 +14,7 @@ export function ReviewForm({ doctors, onAdd }: { doctors: Array<{ id: string; fu
   return (
     <form onSubmit={submit} className="mb-4 grid items-end gap-2 md:grid-cols-4">
       <select value={f.doctorId || doctors[0]?.id || ""} onChange={set("doctorId")} className="rounded-xl border px-3 py-2 text-sm dark:bg-slate-800">
-        {doctors.map((d) => <option key={d.id} value={d.id}>Dr. {d.fullName}</option>)}
+        {doctors.map((d) => <option key={d.id} value={d.id}> {d.fullName}</option>)}
       </select>
       <Input label="Reviewer" value={f.authorName} onChange={set("authorName")} required />
       <Input label="Rating (1-5)" type="number" min={1} max={5} value={f.rating} onChange={set("rating")} required />

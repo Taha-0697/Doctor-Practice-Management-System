@@ -14,26 +14,28 @@ export default function AppointmentsPage() {
       <h1 className="mb-6 text-2xl font-bold text-slate-900">Appointments</h1>
       <div className="grid gap-6 lg:grid-cols-2">
         <AppointmentBookingCard
-          query={b.query}
-          onQueryChange={b.setQuery}
+          query={b.s.query}
+          onQueryChange={b.set("query")}
           patients={b.patients}
-          patientId={b.patientId}
+          patientId={b.s.patientId}
           onSelectPatient={(p) => {
-            b.setPatientId(p.id);
-            b.setQuery(p.name);
+            b.set("patientId")(p.id);
+            b.set("query")(p.name);
           }}
-          slot={b.slot}
-          onSelectSlot={b.setSlot}
+          slot={b.s.slot}
+          onSelectSlot={b.set("slot")}
           bookedCount={b.appts.length}
+          fee={b.feeOpts}
+          onFee={b.setFeeOpts}
           onBook={() => b.submitBooking(false)}
         />
         <AppointmentQueueCard rows={b.appts} />
       </div>
       <ConfirmDialog
-        open={b.confirmOpen}
+        open={b.s.confirmOpen}
         message={en.limitReached}
         onConfirm={() => b.submitBooking(true)}
-        onCancel={() => b.setConfirmOpen(false)}
+        onCancel={() => b.set("confirmOpen")(false)}
       />
     </AppShell>
   );

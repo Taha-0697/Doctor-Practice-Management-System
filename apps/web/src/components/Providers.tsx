@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useSessionGuard } from "@/hooks/useSessionGuard";
+import { GlobalApiFeedback } from "@/components/GlobalApiFeedback";
 
 function SessionWatcher() {
   useSessionGuard();
@@ -13,6 +14,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
   return (
     <QueryClientProvider client={client}>
       <SessionWatcher />
+      <GlobalApiFeedback />
       {children}
     </QueryClientProvider>
   );

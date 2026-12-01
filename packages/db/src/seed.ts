@@ -1,4 +1,5 @@
 import { config } from "dotenv";
+import specs from "./specializations.json";
 
 config({ path: "../../.env.local" });
 config({ path: "../../.env" });
@@ -10,12 +11,7 @@ async function seed() {
   const { seedHospitals } = await import("./seedHospitals");
   const { deduplicateAll } = await import("./deduplicate");
 
-  for (const name of [
-    "Paediatrics",
-    "Cardiology",
-    "Dermatology",
-    "General Medicine",
-  ]) {
+  for (const name of specs) {
     await db.insert(specializations).values({ name }).onConflictDoNothing();
   }
   await seedAdmin();

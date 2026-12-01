@@ -9,8 +9,10 @@ export const prescriptionItemSchema = z.object({
 });
 
 export const prescriptionSchema = z.object({
-  visitId: z.string().uuid(),
+  visitId: z.string().uuid().optional(),
+  appointmentId: z.string().uuid().optional(),
   patientId: z.string().uuid(),
+  diagnosis: z.string().optional(),
   notes: z.string().optional(),
   items: z.array(prescriptionItemSchema).min(1),
   overrideAllergy: z.boolean().default(false),
@@ -25,4 +27,3 @@ export const medicineSchema = z.object({
   manufacturer: z.string().optional(),
   registrationNo: z.string().optional(),
 });
-
