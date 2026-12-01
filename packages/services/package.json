@@ -5,10 +5,13 @@
   "main": "./src/index.ts",
   "types": "./src/index.ts",
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1183.0",
+    "@aws-sdk/s3-presigned-post": "^3.1183.0",
+    "@aws-sdk/s3-request-presigner": "^3.1183.0",
     "@dpms/config": "*",
     "@dpms/db": "*",
     "@dpms/schemas": "*",
+    "files-sdk": "^3.2.1",
     "jose": "^5.9.6"
   }
 }
-
