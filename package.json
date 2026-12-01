@@ -25,6 +25,8 @@
     "@aws-sdk/s3-request-presigner": "^3.1183.0",
     "@neon/config": "^1.14.13",
     "@neon/env": "^2.1.16",
-    "files-sdk": "^3.2.1"
+    "files-sdk": "^3.2.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
   }
 }
