@@ -7,6 +7,16 @@
     "android": {
       "package": "com.dpms.doctorpractice"
     },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "kotlinVersion": "1.9.25"
+          }
+        }
+      ]
+    ],
     "extra": {
       "eas": {
         "projectId": "c295bb0f-6b31-4d9b-8cf5-f90cb14b72b8"
