@@ -6,7 +6,12 @@
     "orientation": "portrait",
     "android": {
       "package": "com.dpms.doctorpractice"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6bd57172-6d0d-44db-8101-bb49e7667acf"
+      }
+    },
+    "owner": "taha-software-house"
   }
 }
-
